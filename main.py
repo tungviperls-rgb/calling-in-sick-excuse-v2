@@ -50,6 +50,7 @@ def main() -> int:
     if "\n" in ENTRY or "\r" in ENTRY:
         print("entry must be one line", file=sys.stderr)
         return 1
+
     try:
         write_entry(OUTPUT_PATH, ENTRY)
         written_to = OUTPUT_PATH
